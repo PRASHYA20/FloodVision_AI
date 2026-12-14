@@ -1,0 +1,28 @@
+
+# Satellite images and datasets
+*.tif
+*.tiff
+*.jp2
+
+# Model checkpoints
+*.pth
+*.pt
+*.h5
+*.keras
+*.onnx
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+venv/
+.env/
+
+# Temporary files
+*.log
+.DS_Store
