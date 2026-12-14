@@ -1,8 +1,8 @@
 FloodVision AI
 
-Flood Detection and Segmentation Using Sentinel-1 SAR Imagery
+Flood Detection and Segmentation Utilizing Sentinel-1 Synthetic Aperture Radar (SAR) Imagery
 
-Project Overview
+Project Overview:-
 
 FloodVision AI is a deep learning project focused on detecting and segmenting flooded regions using Sentinel-1 Synthetic Aperture Radar (SAR) imagery.
 
